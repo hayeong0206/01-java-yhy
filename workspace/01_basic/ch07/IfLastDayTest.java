@@ -1,5 +1,6 @@
 package ch07;
 
+// 입력받은 달(month)의 마지막 날짜를 출력하세요. (윤달은 계산하지 않음)
 public class IfLastDayTest {
     public static void main(String[] args) {
         int month = 4;
