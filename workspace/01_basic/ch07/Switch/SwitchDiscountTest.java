@@ -1,4 +1,4 @@
-package ch07;
+package ch07.Switch;
 
 /*
     회원 등급에 따른 할인 혜택을 적용하는 예제

@@ -1,6 +1,6 @@
-package ch06;
+package ch06.OperatorPriority;
 
-// 완성본은 ch06.OperatorPrioritySolve.java로 작성하세요.
+// 완성본은 ch06.OperatorPriority.OperatorPrioritySolve.java로 작성하세요.
 public class OperatorPriorityQuiz {
     public static void main(String[] args) {
         System.out.println("=== [문제 1] 괄호로 연산 우선순위 지정 ===");

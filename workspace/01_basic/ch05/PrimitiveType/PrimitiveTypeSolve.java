@@ -1,6 +1,6 @@
-package ch05;
+package ch05.PrimitiveType;
 
-// 완성본은 ch05.PrimitiveTypeSolve.java로 작성하세요.
+// 완성본은 ch05.PrimitiveType.PrimitiveTypeSolve.java로 작성하세요.
 public class PrimitiveTypeSolve {
     public static void main(String[] args) {
         System.out.println("=== [문제 1] 기본 자료형과 변수 선언 ===");

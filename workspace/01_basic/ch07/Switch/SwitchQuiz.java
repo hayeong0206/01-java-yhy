@@ -1,4 +1,4 @@
-package ch07;
+package ch07.Switch;
 
 public class SwitchQuiz {
     public static void main(String[] args) {

@@ -1,4 +1,4 @@
-package ch05;
+package ch05.TypeCasting;
 
 public class TypeCastingTest {
     public static void main(String[] args){

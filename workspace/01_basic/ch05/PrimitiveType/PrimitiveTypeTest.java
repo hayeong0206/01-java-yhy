@@ -1,4 +1,4 @@
-package ch05;
+package ch05.PrimitiveType;
 
 public class PrimitiveTypeTest {
     public static void main(String[] args){ // main 메서드: 자바 프로그램의 시작

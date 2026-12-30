@@ -1,8 +1,8 @@
-package ch05;
+package ch05.Scanner;
 
 import java.util.Scanner;
 
-// 완성본은 ch05.ScannerSolve.java로 작성하세요.
+// 완성본은 ch05.Scanner.ScannerSolve.java로 작성하세요.
 public class ScannerQuiz {
     public static void main(String[] args) {
         System.out.println("=== [문제 1] Scanner로 두 수의 합계와 평균 출력 ===");

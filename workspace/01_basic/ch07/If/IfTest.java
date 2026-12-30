@@ -1,4 +1,4 @@
-package ch07;
+package ch07.If;
 
 public class IfTest {
     public static void main(String[] args) {

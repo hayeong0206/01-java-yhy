@@ -1,4 +1,4 @@
-package ch06;
+package ch06.Operator;
 
 public class OperatorTest {
     public static void main(String[] args) {

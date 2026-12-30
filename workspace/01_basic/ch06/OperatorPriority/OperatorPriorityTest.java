@@ -1,4 +1,4 @@
-package ch06;
+package ch06.OperatorPriority;
 
 public class OperatorPriorityTest {
     public static void main(String[] args) {
