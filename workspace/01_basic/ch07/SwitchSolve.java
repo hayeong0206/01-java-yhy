@@ -49,6 +49,13 @@ public class SwitchSolve {
         }
         System.out.println(result);
 
+        result = switch (day) {
+            case "SAT", "SUN" -> "주말";
+            case "MON", "TUE", "WED", "THU", "FRI" -> "평일";
+            default -> "알 수 없음";
+        };
+        System.out.println(result);
+
         switch (number) {
             case 1:
                 result = "하나";
@@ -61,5 +68,15 @@ public class SwitchSolve {
                 break;
         }
         System.out.println(result);
+
+
+        //switch Expression으로 구현
+        result = switch (number){
+            case 1 -> "하나";
+            case 2 -> "둘";
+            default -> "기타";
+        };
+        System.out.println(result);
+
     }
 }
